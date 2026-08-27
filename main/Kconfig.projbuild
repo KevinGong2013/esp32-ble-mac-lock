@@ -2,7 +2,7 @@ menu "Mac Lock"
 
 config MACLOCK_KBD_NAME
     string "BLE keyboard name (shown on the Mac)"
-    default "esp32-mac-key"
+    default "AI Passport"
     help
       The Bluetooth device name the board advertises. Pick something unique.
       If you rename it after a Mac already paired it, remove the old device from

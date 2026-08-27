@@ -1,6 +1,9 @@
-# esp32-ble-mac-lock
+# AI Passport Locker
 
-Turn any BLE‑capable ESP32 into a **one‑tap Mac lock / unlock key**.
+**One‑tap lock / unlock key for your Mac.** Step away → press to lock; come back →
+press to unlock (it types your login password for you). Published on the FoloToy AI
+Passport community as **AI Passport Locker**; this repository is its open‑source
+implementation and also runs on any BLE‑capable ESP32.
 
 The board pretends to be a Bluetooth (BLE HID) keyboard. Once you pair it with your
 Mac:
@@ -97,7 +100,7 @@ MIT — see [LICENSE](LICENSE).
 
 ## 中文说明
 
-把任意带 BLE 的 ESP32 做成 **一键锁屏 / 一键解锁 Mac** 的小工具。板子伪装成蓝牙(BLE HID)
+**AI Passport Locker** —— 一键锁屏 / 一键解锁 Mac 的小工具。把任意带 BLE 的 ESP32 都能做成它。板子伪装成蓝牙(BLE HID)
 键盘，和 Mac 配对后：**锁屏**发 `Ctrl+Cmd+Q`；**解锁**在锁屏界面盲敲你存的开机密码 + 回车。
 可用**串口命令**或**可选实体按钮**触发，无需屏幕。
 
