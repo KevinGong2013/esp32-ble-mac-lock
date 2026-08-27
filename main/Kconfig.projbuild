@@ -1,0 +1,28 @@
+menu "Mac Lock"
+
+config MACLOCK_KBD_NAME
+    string "BLE keyboard name (shown on the Mac)"
+    default "esp32-mac-key"
+    help
+      The Bluetooth device name the board advertises. Pick something unique.
+      If you rename it after a Mac already paired it, remove the old device from
+      the Mac's Bluetooth settings first (macOS caches the name by address).
+
+config MACLOCK_LOCK_GPIO
+    int "LOCK button GPIO (-1 to disable)"
+    default -1
+    range -1 48
+    help
+      GPIO wired to a momentary button to GND (internal pull-up is enabled).
+      Pressing it locks the Mac. -1 disables the physical button (use the
+      serial `lock` command instead).
+
+config MACLOCK_UNLOCK_GPIO
+    int "UNLOCK button GPIO (-1 to disable)"
+    default -1
+    range -1 48
+    help
+      GPIO wired to a momentary button to GND. Pressing it types the stored
+      password + Enter. -1 disables it (use the serial `unlock` command).
+
+endmenu
